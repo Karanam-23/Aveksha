@@ -1,0 +1,43 @@
+# IntelliJ / Android Studio
+.idea/
+*.iml
+
+# Gradle
+.gradle/
+build/
+app/build/
+
+# Local config
+local.properties
+
+# Firebase / Secrets
+google-services.json
+serviceAccountKey.json
+
+# Signing keys
+*.jks
+*.keystore
+
+# Android build
+captures/
+.externalNativeBuild/
+.cxx/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Navigation / IDE temp files
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+
+# Temporary / ML training files
+temp_*.kt
+*.onnx
+*.pt
+*.npy
+*_saved_model/
